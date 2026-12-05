@@ -1,0 +1,19 @@
+# legal-matter-logs-python
+
+> Search structured legal matter transitions from a Python job with one Infrai key.
+
+## What this repository proves
+
+User outcome: A small typed workflow that emits and searches three auditable legal matter transitions.
+Use case: legal matter audit logs
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `logs.ingest`
+
+Infrai capabilities used: logs.ingest, logs.search, account.keys.list
+Runnable entry points: see README.md
+Verification sources: `tests/test_legal_workflow.py`, `tests/test_infrai_client.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
